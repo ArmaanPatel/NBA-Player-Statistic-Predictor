@@ -1,0 +1,13 @@
+Stat,Model,Accuracy,Lines
+Pts,Baseline,49.7,2658
+Pts,Logistic Regression,49.8,2658
+Reb,Baseline,53.3,2464
+Reb,Logistic Regression,53.9,2464
+Ast,Baseline,52.3,1910
+Ast,Logistic Regression,52.8,1910
+Stl,Baseline,60.0,881
+Stl,Logistic Regression,61.6,881
+Blk,Baseline,57.2,442
+Blk,Logistic Regression,58.6,442
+Fg3M,Baseline,55.5,2128
+Fg3M,Logistic Regression,56.0,2128
