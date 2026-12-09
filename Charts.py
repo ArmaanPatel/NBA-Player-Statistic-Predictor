@@ -118,8 +118,26 @@ plt.ylim(30, 70)
 # Show legend with the dashed line in it 
 plt.legend() 
 
-# Save over and under chart in the Results folder 
+# Save over and under chart in the Results folder
 plt.savefig("Results/Over Under Chart.png") 
+ 
+# Load box score features to get the stats for the current players 
+features = pd.read_csv("Cleaned Data/Box Score Features.csv")
+ 
+# Print the average of each stat per game for the current players 
+print(f"The average of each stat per game is:\n{features[stats].mean().round(2).to_string()}")
+
+# Print the standard deviation of each stat for the current players 
+print(f"\nThe standard deviation of each stat is:\n{features[stats].std().round(2).to_string()}")
+ 
+# Print the percent of games where a player had 0 of each stat
+print(f"\nThe percent of games where a player had 0 of each stat is:\n{zero_games['Games With 0'].round(1).to_string()}")
+
+# Print the percent of DraftKings lines that went over and under for each stat
+print(f"\nThe percent of DraftKings lines that went over and under for each stat is:\n{hit_rate.round(1).to_string()}") 
+
+# Print the percent of all DraftKings lines that went over  
+print(f"\nThe percent of all DraftKings lines that went over is {lines['Sportsbook_Over'].mean() * 100:.1f}%")  
 
 # Print where the charts were saved at 
-print("The charts were saved in the Results folder as MAE Chart.png, Accuracy Chart.png, Zero Games Chart.png, and Over Under Chart.png")
+print("\nThe charts were saved in the Results folder as MAE Chart.png, Accuracy Chart.png, Zero Games Chart.png, and Over Under Chart.png")
