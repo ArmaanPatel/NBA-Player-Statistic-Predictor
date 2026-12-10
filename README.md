@@ -27,6 +27,8 @@ Codebench already has most of the packages that we used, but this line will inst
 
 pip install -r requirements.txt
 
+This installs pandas, numpy, scikit-learn, matplotlib, and nba_api so you don't need to install anything else or get an API key.
+
 ### Step 4: Run the program
 
 python Predict.py
@@ -110,3 +112,4 @@ python Charts.py
 python Predict.py
 
 DownloadData.py gets all of the box scores from NBA.com so it takes around 5-10 minutes. The DraftKings lines came from a website called Apify, so we could not make that part run again and we just put the lines in the Raw Data folder.
+
