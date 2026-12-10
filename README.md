@@ -1,64 +1,54 @@
 # NBA Player Statistic Predictor
-    
-By: Armaan Patel (amp692) and Jash Patel (jap684) 
- 
-## How to Run Our Code 
 
-You need to have Python 3.10 or newer to run our project in VS Code. 
- 
-### Download our project 
+By: Armaan Patel (amp692) and Jash Patel (jap684)
 
-Open a new terminal and run these two lines to download our project and go into the project folder: 
+GitHub: https://github.com/ArmaanPatel/NBA-Player-Statistic-Predictor
 
-git clone https://github.com/ArmaanPatel/NBA-Player-Statistic-Predictor.git  
-cd NBA-Player-Statistic-Predictor
- 
-### Set up the virtual environment and install everything 
+## How to Run Our Code in Codebench
 
-Run these three lines inside of the same exact terminal. The first line makes the virtual environment, the second turns it on, and the third installs all of the packages that our project needs.   
+### Step 1: Open a terminal and go into the folder with our project
 
-Windows: 
+In Codebench, click Filebrowser on the left side, then click the green + button at the top, and then click Terminal under Other. The terminal will start in your home folder, so use cd to go into the folder that has our zip file in it. For example, if it is in the Final Project Submission folder:
 
-python -m venv .venv  
-.venv\Scripts\activate  
+cd "assignments/Final Project Submission"
+
+### Step 2: Unzip our project
+
+Codebench does not have the unzip command, so we use Python to unzip it instead. Run these two lines to unzip our project and then go into the project folder:
+
+python -m zipfile -e NBA-Player-Statistic-Predictor-main.zip .  
+cd NBA-Player-Statistic-Predictor-main
+
+If the project folder is already unzipped, you can skip the first line and just use cd to go into it.
+
+### Step 3: Install the packages
+
+Codebench already has most of the packages that we used, but this line will install the ones that are missing:
+
 pip install -r requirements.txt
-    
-Mac: 
- 
-python3 -m venv .venv  
-source .venv/bin/activate  
-pip install -r requirements.txt
-  
-After everything is done, you should see (.venv) at the start of the line in your terminal. 
-     
-### Run the program  
- 
-Windows: 
- 
+
+### Step 4: Run the program
+
 python Predict.py
 
-Mac: 
-  
-python3 Predict.py
- 
-All of our data and results are already inside this repository, so you can just run Predict.py on its own right away. It takes about 15-20 seconds to start since it trains the models first.
+All of our data and results are already inside this folder, so you can just run Predict.py on its own right away. It takes about 15-20 seconds to start since it trains the models first.
 
 ## How to Use the Program
 
 When it asks for a player name, type in the full name of any current NBA player, like LeBron James.
- 
-When it asks for the opponent, type in the team name of who they are playing against, like the Heat. 
 
-When it asks if the game is home or away, type in Home if the player's team is playing at their own arena or Away if they are playing at the other team's arena. In the example below it is Away. 
+When it asks for the opponent, type in the team name of who they are playing against, like the Heat.
 
-It will then output a list of the six main stats with a number next to each one. Type in the numbers of the stats you want predictions for with commas in between, like 1,2,3 to get points, rebounds, and assists. 
+When it asks if the game is home or away, type in Home if the player's team is playing at their own arena or Away if they are playing at the other team's arena. In the example below it is Away.
 
-It will then ask for the sportsbook line for each stat that you picked. The sportsbook line is the number that a sports betting app like DraftKings/FanDuel sets for the player, where you bet on if they will go over/under it. You can find it in the player props section on any of those apps. For example, if DraftKings has LeBron's points at 18.5, type in 18.5 for the points line.    
+It will then output a list of the six main stats with a number next to each one. Type in the numbers of the stats you want predictions for with commas in between, like 1,2,3 to get points, rebounds, and assists.
 
-The program will then show the predicted stat, his average over his last 10 games, the chance of him going over the line, as well as a recommendation to either take the over, take the under, or skip the bet since it is too close.     
-  
-It will then ask for another player's name, so you can type in another player to keep going or type in quit to stop the program. 
- 
+It will then ask for the sportsbook line for each stat that you picked. The sportsbook line is the number that a sports betting app like DraftKings/FanDuel sets for the player, where you bet on if they will go over/under it. You can find it in the player props section on any of those apps. For example, if DraftKings has LeBron's points at 18.5, type in 18.5 for the points line.
+
+The program will then show the predicted stat, his average over his last 10 games, the chance of him going over the line, as well as a recommendation to either take the over, take the under, or skip the bet since it is too close.
+
+It will then ask for another player's name, so you can type in another player to keep going or type in quit to stop the program.
+
 ### Example  
 
 Player name (e.g. Stephen Curry) or quit to stop: LeBron James  
@@ -107,9 +97,9 @@ Player name (e.g. Stephen Curry) or quit to stop: quit
 Thank you for using the NBA Player Statistic Predictor!
 
 ## Running Everything From the Start (Optional)
- 
-You do not need to do this, but if you want to make all of the data and results again yourself, run these one at a time in this exact order while the virtual environment (.venv) is still on: 
- 
+
+You do not need to do this to use the program, but if you want to make all of the data and results again yourself, run these one at a time in this exact order from inside the project folder:
+
 python DownloadData.py  
 python CleanData.py  
 python BuildFeatures.py  
@@ -118,5 +108,5 @@ python LinearModels.py
 python OverUnder.py  
 python Charts.py  
 python Predict.py
-    
-DownloadData.py gets all of the box scores from NBA.com so it takes around 5-10 minutes. The DraftKings lines came from a website called Apify, so we could not make that part run again and we just put the lines in the Raw Data folder. 
+
+DownloadData.py gets all of the box scores from NBA.com so it takes around 5-10 minutes. The DraftKings lines came from a website called Apify, so we could not make that part run again and we just put the lines in the Raw Data folder.
