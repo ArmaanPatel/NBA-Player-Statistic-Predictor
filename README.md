@@ -33,7 +33,7 @@ This installs pandas, numpy, scikit-learn, matplotlib, and nba_api so you don't 
 
 python Predict.py
 
-All of our data and results are already inside this folder, so you can just run Predict.py on its own right away. It takes about 15-20 seconds to start since it trains the models first.
+All of our data and results are already inside this folder, so you can just run Predict.py on its own right away. It takes about 1-2 minutes to start since it trains the models first.
 
 ## How to Use the Program
 
