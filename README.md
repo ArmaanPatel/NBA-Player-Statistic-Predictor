@@ -4,9 +4,11 @@ By: Armaan Patel (amp692) and Jash Patel (jap684)
 
 GitHub: https://github.com/ArmaanPatel/NBA-Player-Statistic-Predictor
 
+Code: All of our code and results are in the Code folder of our submission, and our full project with all of the data is on our GitHub.
+
 ## How to Run Our Code in Codebench
 
-Our data files are too big to submit on Codebench since it only allows 50 MB, so the Code folder in our submission has all of our code and results but not the three biggest data files. Our full project with all of the data is on our public GitHub, so these steps download it from there and then run it.
+Our data files are too big to submit on Codebench since it only allows 50 MB, so the Code folder does not have the three biggest data files. These steps download our full project from our public GitHub and then run it.
 
 ### Step 1: Open a terminal and go into our submission folder
 
