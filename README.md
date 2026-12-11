@@ -6,20 +6,23 @@ GitHub: https://github.com/ArmaanPatel/NBA-Player-Statistic-Predictor
 
 ## How to Run Our Code in Codebench
 
-### Step 1: Open a terminal and go into the folder with our project
+Our data files are too big to submit on Codebench since it only allows 50 MB, so the Code folder in our submission has all of our code and results but not the three biggest data files. Our full project with all of the data is on our public GitHub, so these steps download it from there and then run it.
 
-In Codebench, click Filebrowser on the left side, then click the green + button at the top, and then click Terminal under Other. The terminal will start in your home folder, so use cd to go into the folder that has our zip file in it. For example, if it is in the Final Project Submission folder:
+### Step 1: Open a terminal and go into our submission folder
+
+In Codebench, click Filebrowser on the left side, then click the green + button at the top, and then click Terminal under Other. The terminal will start in your home folder, so use cd to go into the folder that has this README file in it. For example, if it is in the Final Project Submission folder:
 
 cd "assignments/Final Project Submission"
 
-### Step 2: Unzip our project
+### Step 2: Download and unzip our project
 
-Codebench does not have the unzip command, so we use Python to unzip it instead. Run these two lines to unzip our project and then go into the project folder:
+Run these three lines one at a time. The first line downloads our full project from our GitHub, the second line unzips it, and the third line goes into the project folder:
 
+python -c "import urllib.request; urllib.request.urlretrieve('https://github.com/ArmaanPatel/NBA-Player-Statistic-Predictor/archive/refs/heads/main.zip', 'NBA-Player-Statistic-Predictor-main.zip')"  
 python -m zipfile -e NBA-Player-Statistic-Predictor-main.zip .  
 cd NBA-Player-Statistic-Predictor-main
 
-If the project folder is already unzipped, you can skip the first line and just use cd to go into it.
+We use Python to unzip it since Codebench does not have the unzip command.
 
 ### Step 3: Install the packages
 
@@ -33,7 +36,7 @@ This installs pandas, numpy, scikit-learn, matplotlib, and nba_api so you don't 
 
 python Predict.py
 
-All of our data and results are already inside this folder, so you can just run Predict.py on its own right away. It takes about 1-2 minutes to start since it trains the models first.
+All of our data and results are already inside the project folder, so you can just run Predict.py on its own right away. It takes about 1-2 minutes to start since it trains the models first.
 
 ## How to Use the Program
 
